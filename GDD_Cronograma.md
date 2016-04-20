@@ -23,7 +23,7 @@ configuração.
 Controlará danos e mortes. Portanto, colisões e destructables. Bem como buracos
 no cenário.
 
-### Sistema de modos
+### Sistema de vitórias
 
 Determinará como se vence. Criar elementos no jogo, desde jogadores (dependendo
 do modo de respawn, se houver) até elementos de cenário (como bandeiras, caixas
