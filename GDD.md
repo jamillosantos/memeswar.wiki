@@ -22,4 +22,4 @@
 
 ## 9 Cutscenes
 
-## 10 [Cronograma](GDD/Cronograma)
+## 10 [Cronograma](GDD_Cronograma)
