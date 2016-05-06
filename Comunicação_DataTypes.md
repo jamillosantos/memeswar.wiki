@@ -1,12 +1,9 @@
-Links: [Anterior](Comunicação) | [Próximo](Comunicação_Mensagens_Handshake)
---
-
 # Datatypes
 Nesta seção serão encontradas descritas todas as estrutura de dados das mensagens do documento de comunicação.
 
-# Estrutura de dados auxiliares
+## Estrutura de dados auxiliares
 
-## <a name="data-vector3"></a>Vector3
+### <a name="data-vector3"></a>Vector3
 
 * `x`: Float _[opcional]_
 
@@ -29,7 +26,7 @@ Exemplo:
 }
 ```
 
-## <a name="data-transformation"></a>Transformation
+### <a name="data-transformation"></a>Transformation
 
 * `position`: [Vector3](#data-vector3) _[opcional]_
 
@@ -66,7 +63,7 @@ Exemplo:
 }
 ```
 
-## <a name="data-gameObjectState"></a>GameObjectState
+### <a name="data-gameObjectState"></a>GameObjectState
 
 * `transformation`: [Transformation](#data-transformation) _[opcional]_
 * `velocity`: [Vector3](#data-vector3) _[opcional]_
@@ -82,9 +79,9 @@ Exemplo:
 --
 --
 
-# Mensagens trocadas na comunicação
+## Mensagens trocadas na comunicação
 
-## `JSON 1`: <a name="json1"></a>Handshake
+### `JSON 1`: <a name="json1"></a>Handshake
 
 * `nickname`: String
 
@@ -102,7 +99,7 @@ Exemplo:
 }
 ```
 
-## `JSON 2`: <a name="json2"></a>Handshake Response
+### `JSON 2`: <a name="json2"></a>Handshake Response
 
 * `port`: Int
 
@@ -115,7 +112,7 @@ Exemplo:
 }
 ```
 
-## `JSON 3`: <a name="json3"></a>Game Creation/Update
+### `JSON 3`: <a name="json3"></a>Game Creation/Update
 
 * `command`: String
 
