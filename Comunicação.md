@@ -6,3 +6,6 @@ O protocolo `UDP` seria utilizado para enviar as estado de objetos (personagens 
 O protocolo `TCP` seria utilizado em informações mais vitais como a nascimento/morte de um jogador, informação de um tiro disparado, etc.
 
 Embora este protocolo não seja plenamente o adequando em algumas situações do jogo, ele foi escolhido para facilitar a implementação e os erros decorrentes da não entrega de alguns pacotes **não serão levados em consideração**.
+
+--
+Anterior | [Próximo](Comunicacao_Datatypes)
