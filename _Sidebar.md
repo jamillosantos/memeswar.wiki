@@ -1,5 +1,5 @@
 # Comunicação
-**[Descrição](Introdução)**<br/>
+**[Introdução](Comunicação)**<br/>
 **[Data types](Comunicação_DataTypes)**
 
 ## Mensagens
