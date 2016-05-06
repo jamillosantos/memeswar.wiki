@@ -1,7 +1,7 @@
 # Comunicação
 **[Descrição](Comunicação)**<br/>
-**[Data types](Comunicacao_Datatypes)**
+**[Data types](Comunicação_DataTypes)**
 
 ## Mensagens
 **[Handshake](Comunicação_Mensagens_Handshake)**<br/>
-**[Criação/Rastreio de GameObject](https://github.com/jamillosantos/memeswar/wiki/Comunica%C3%A7%C3%A3o_Mensagens_CriacaoEstadoGameObject)**<br/>
+**[Criação/Rastreio de GameObject](Comunicação_Mensagens_CriacaoEstadoGameObject)**<br/>
