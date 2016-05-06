@@ -1,2 +1,2 @@
-Link úteis:
-* [GDD](GDD)
+
+1. [Protocolo de comunicação](Comunicação);
