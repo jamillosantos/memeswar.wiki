@@ -6,7 +6,7 @@
 
 Existem dois tipos básicos de GameObject na divisão em nossa mecânica e eles são:
 
-* **Rastreaveis**
+* **Rastreáveis**
 
     Os GameObjects rastreáveis são aqueles que precisam ter seu estado (parcial ou completamente) compartilhados entre todos os jogadores clientes. Ex: Jogadores.
 
