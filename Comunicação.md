@@ -16,16 +16,46 @@ O _Handshake_ é sempre será iniciado pelo cliente.
 
 O cliente envia as seguintes informações ao servidor.
 
-* **Nickname**: Nome do jogador;
-* **Skins**: Lista de acessórios do jogador;
+--
 
-`JSON 1`: <a name="json1"></a>Handshake
+##### `JSON 1`: <a name="json1"></a>Handshake
+
+* `nickname`: String
+
+    Nome do jogador.
+
+* `skins`: String[]
+
+    Lista de acessórios do jogador.
+
+Exemplo:
 ```json
 {
   "nickname":"Cabeça",
   "skins":["jedi","moicano"]
 }
 ```
+--
 
 ### 2 Servidor
-O servidor recebe e distribui a informação que existe um novo jogador conectado para todos os outros jogadores. A informação distribuída é a mesma que o servidor recebeu: [Handshake](#json1).
+1. O servidor recebe o [Json 1](#json1);
+2. Distribui a informação que existe um novo jogador conectado para todos os outros jogadores. A informação distribuída é a mesma que o servidor recebeu: [Json 1](#json1);
+3. Envia ao jogador o [Json 2](#json2) com informações da nova `endpoint` para comunicação;
+
+--
+##### `JSON 2`: <a name="json2"></a>Handshake Response
+
+* `port`: Int
+
+    Nova porta de conexão do usuário.
+
+Exemplo:
+```json
+{
+  "port": 12345
+}
+```
+--
+
+### 3 Cliente
+O cliente receberá a o [Json 2](#json2) e passará a enviar os seguintes pacotes à nova porta.
