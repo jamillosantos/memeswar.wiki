@@ -15,3 +15,6 @@ O cliente envia as seguintes informações ao servidor.
 
 ## 3 Cliente
 O cliente receberá a mensagem [[Json 2](Comunicação_DataTypes#json2)] e passará a enviar os seguintes pacotes à nova porta.
+
+--
+[Anterior](Comunicação_Datatypes) | [Próximo](Comunicação_Mensagens_CriacaoEstadoGameObject)
