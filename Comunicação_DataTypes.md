@@ -111,7 +111,7 @@ Exemplo:
 }
 ```
 
-## `JSON 3`: <a name="json3"></a>Game Creation
+## `JSON 3`: <a name="json3"></a>Game Creation/Update
 
 * `command`: String
 
@@ -130,6 +130,7 @@ Exemplo:
 {
   "command":"gameObjectCreation",
   "name": "GameObjectClass",
+  "id": "unique id of object here",
   "gameObject": { ... }
 }
 ```
