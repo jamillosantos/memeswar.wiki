@@ -1,4 +1,4 @@
-[Anterior](Comunicação) | [Próximo](Comunicação_Mensagens_Handshake)
+Links: [Anterior](Comunicação) | [Próximo](Comunicação_Mensagens_Handshake)
 --
 
 # Datatypes
