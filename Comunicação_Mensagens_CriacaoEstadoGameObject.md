@@ -12,7 +12,11 @@ Existem dois tipos básicos de GameObject na divisão em nossa mecânica e eles 
 
 * **Cosméticos**
 
-    São os GameObjects que não precisam ter seu estado rastreado no sistema. Normalmente são GameObjects que representam apenas efeitos visuais no sistema. Ex: Explosões, sistemas de partículas .
+    São os GameObjects que não precisam ter seu estado rastreado no sistema. Normalmente são GameObjects que representam apenas efeitos visuais no sistema.
+
+* **Independentes**
+
+    São os GameObjects precisam ser criados mas seu estado não precisa ser rastreado, porém, ele terá alguma influência na partida quando alguma evento específico ocorrer. Ex: Tiros (são criados compartilhadamente com estados iniciais, mas o cliente que gerencia se ele é atingido ou não. **Passível de hack**).
 
 O servidor não faz distinção entre GameObjects, quem faz isso é o cliente. O cliente sabe quais são os tipos de objetos que devem ser rastreados e distribuídos.
 
