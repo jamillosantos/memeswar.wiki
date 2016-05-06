@@ -121,6 +121,10 @@ Exemplo:
 
     Identificador de qual GameObject deve ser instanciado.
 
+* `id`: String
+
+    Identificador da instância no sistema.
+
 * `gameObject`: [GameObjectState](#data-gameObjectState)
 
     GameState Object
