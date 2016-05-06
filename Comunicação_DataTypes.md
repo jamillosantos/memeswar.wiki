@@ -1,3 +1,7 @@
+[Anterior](Comunicação) | [Próximo](Comunicação_Mensagens_Handshake)
+--
+
+# Datatypes
 Nesta seção serão encontradas descritas todas as estrutura de dados das mensagens do documento de comunicação.
 
 # Estrutura de dados auxiliares
@@ -138,3 +142,6 @@ Exemplo:
   "gameObject": { ... }
 }
 ```
+
+--
+[Anterior](Comunicação) | [Próximo](Comunicação_Mensagens_Handshake)
