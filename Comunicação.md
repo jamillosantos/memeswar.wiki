@@ -8,4 +8,4 @@ O protocolo `TCP` seria utilizado em informações mais vitais como a nascimento
 Embora este protocolo não seja plenamente o adequando em algumas situações do jogo, ele foi escolhido para facilitar a implementação e os erros decorrentes da não entrega de alguns pacotes **não serão levados em consideração**.
 
 --
-Anterior | [Próximo](Comunicacao_Datatypes)
+Anterior | [Próximo](Comunicação_Datatypes)
