@@ -6,6 +6,8 @@ O _Handshake_ é sempre será iniciado pelo cliente.
 
 ## 1 Cliente
 
+O cliente deverá enviar informações para o servidor, informando sua intenção de conexão.
+
 1. O cliente envia o [[Json 1](Comunicação_DataTypes#json1)] para o servidor.
 
 ## 2 Servidor
