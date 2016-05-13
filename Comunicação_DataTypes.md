@@ -105,10 +105,6 @@ Exemplo:
 
     Nova porta de conexão do usuário.
 
-* `name`: String
-
-    Nome do servidor de identificação do servidor.
-
 Exemplo:
 ```json
 {
@@ -142,6 +138,36 @@ Exemplo:
   "name": "GameObjectClass",
   "id": "unique id of object here",
   "gameObject": { ... }
+}
+```
+
+
+### `JSON 4`: <a name="json4"></a>Discovery
+
+Nenhum dado especial é requerido.
+
+Exemplo:
+```json
+{}
+```
+
+### `JSON 5`: <a name="json5"></a>Discovery Response
+
+Nenhum dado especial é requerido.
+
+* `name`: String
+
+    O nome de apresentação do servidor.
+
+* `version`: String
+
+    Versão do servidor.
+
+Exemplo:
+```json
+{
+  "name": "Desenvolvimento de jogos - IFRN",
+  "version": "1.0.0"
 }
 ```
 

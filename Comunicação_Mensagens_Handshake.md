@@ -9,11 +9,13 @@ O _Handshake_ é sempre será iniciado pelo cliente.
 O cliente envia as seguintes informações ao servidor.
 
 ## 2 Servidor
+
 1. O servidor recebe uma mensagem [[Json 1](Comunicação_DataTypes#json1)];
 2. Distribui a informação que existe um novo jogador conectado para todos os outros jogadores. A mensagem distribuída é a mesma que o servidor recebeu [[Json 1](Comunicação_DataTypes#json1)];
 3. Envia ao jogador uma mensagem [[Json 2](Comunicação_DataTypes#json2)] com informações da nova `endpoint` para comunicação;
 
 ## 3 Cliente
+
 O cliente receberá a mensagem [[Json 2](Comunicação_DataTypes#json2)] e passará a enviar os seguintes pacotes à nova porta.
 
 --
