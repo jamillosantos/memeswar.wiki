@@ -172,4 +172,4 @@ Exemplo:
 ```
 
 --
-[Anterior](Comunicação) | [Próximo](Comunicação_Mensagens_Handshake)
+[Anterior](Comunicação) | [Próximo](Comunicação_Mensagens_Descoberta)

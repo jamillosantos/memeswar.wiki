@@ -20,3 +20,6 @@ O servidor deverá estar iniciado e esperando conexões na porta padrão do jogo
 ### 3 Servidor
 
 1. O servidor responde um [JSON 5](Comunicação_DataTypes#json5) de descoberta via broadcast.
+
+--
+[Anterior](Comunicação_DataTypes) | [Próximo](Comunicação_Mensagens_Handshake)
