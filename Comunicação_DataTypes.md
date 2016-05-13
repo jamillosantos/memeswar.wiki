@@ -105,10 +105,15 @@ Exemplo:
 
     Nova porta de conexão do usuário.
 
+* `name`: String
+
+    Nome do servidor de identificação do servidor.
+
 Exemplo:
 ```json
 {
-  "port": 12345
+  "port": 12345,
+  "name": "Desenvolvimento de jogos: IFRN"
 }
 ```
 
