@@ -153,8 +153,6 @@ Exemplo:
 
 ### `JSON 5`: <a name="json5"></a>Discovery Response
 
-Nenhum dado especial é requerido.
-
 * `name`: String
 
     O nome de apresentação do servidor.
@@ -162,6 +160,66 @@ Nenhum dado especial é requerido.
 * `version`: String
 
     Versão do servidor.
+
+Exemplo:
+```json
+{
+  "name": "Desenvolvimento de jogos - IFRN",
+  "version": "1.0.0"
+}
+```
+
+### `JSON 6`: <a name="json6"></a>Events
+
+* `type`: String (died|suicide|double-kill|multi-kill|mega-kill|game-end)
+
+    Tipo de evento que será enviado.
+
+* `payload`: Object
+
+    Parametros dos eventos que serão enviados.
+
+#### Payloads por tipo
+
+* `died`:
+
+  Disparado pelo cliente (jogador assassinado), é acionado quando um jogador é assassinado.
+
+  ##### Payload
+
+  * `killer`: String
+
+       Id do assassino.
+
+* `suicide`:
+
+    Disparado pelo cliente, ele é acionado em caso de suicídio.
+
+    _(Nenhum dado precisa ser adicionado.)_
+
+* `double-kill`:
+
+    Disparado pelo cliente, é acionado em caso de duplo assassinato.
+
+    _(Nenhum dado precisa ser adicionado.)_
+
+* `mega-kill`:
+
+    Disparado pelo cliente, é acionado em caso de triplo assassinato.
+
+    _(Nenhum dado precisa ser adicionado.)_
+
+* `multi-kill`:
+
+    Disparado pelo cliente, é acionado em caso de quatruplo (ou mais) assassinato.
+
+    _(Nenhum dado precisa ser adicionado.)_
+
+* `game-end`:
+
+    Disparado pelo servidor, é acionado pelo servidor quando uma partida é encerrada.
+
+    _(Nenhum dado precisa ser adicionado.)_
 
 Exemplo:
 ```json

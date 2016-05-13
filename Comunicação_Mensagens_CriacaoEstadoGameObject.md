@@ -35,3 +35,6 @@ O cliente recebe a mensagem e verifica se o `ID` já está criado.
 
 * Caso sim, o `GameObject` será atualizado de acordo com o estado informado;
 * Caso não, o `GameObject` será criado.
+
+--
+[Anterior](Comunicação_Mensagens_Descoberta) | [Próximo](Comunicação_Mensagens_Eventos)
