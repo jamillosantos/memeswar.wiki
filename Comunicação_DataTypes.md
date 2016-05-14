@@ -157,6 +157,10 @@ Exemplo:
 
     O nome de apresentação do servidor.
 
+* `players`: Int
+
+    Quantidade de jogadores já dentro do servidor.
+
 * `version`: String
 
     Versão do servidor.
